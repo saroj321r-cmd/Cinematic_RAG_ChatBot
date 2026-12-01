@@ -28,3 +28,4 @@ js/chat.js        chat UI, upload UI, conversations, streaming, citations
 - `generate()` in `js/rag.js`: replace with an LLM call that receives the retrieved chunks as context (needs a backend to keep API keys private)
 - Persistence: documents and chats are in memory only
 - OCR for scanned PDFs, reranking
+# Cinematic_RAG_ChatBot
